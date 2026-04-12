@@ -43,4 +43,7 @@ The goal of this project is to understand how design concepts are translated int
 - Learned how to organize a front-end project  
 
 ---
+##  Design File
+[Figma Design]([https://figma.com/your-link](https://www.figma.com/design/wqMGxsu97t8tqhRKoM1uaC/AnushaGhimire?node-id=0-1&t=thF1VevRnH27Nszn-1))
+
 
